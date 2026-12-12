@@ -49,12 +49,6 @@ export const App: React.FC = () => {
     setIsOpen(true)
     setStartMusic(true)
 
-    // Perbarui URL hash secara halus tanpa reload halaman
-    try {
-      window.history.replaceState(null, '', '#open')
-    } catch {
-      // Abaikan jika tidak diizinkan oleh sandbox
-    }
 
     // Scroll halus ke intro hero
     setTimeout(() => {
