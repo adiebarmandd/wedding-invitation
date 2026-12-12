@@ -68,7 +68,6 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
               className="absolute inset-0 w-full h-full object-cover"
             />
           )}
-          />
           {/* Dark Overlay for contrast */}
           <div className="absolute inset-0 bg-black/20" />
         </div>
