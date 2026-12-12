@@ -106,7 +106,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
             hasVideo ? 'text-white' : 'text-[#41372F]'
           }`}
         >
-          {groomName}
+          {brideName}
         </h2>
 
         {/* Ampersand with pleasant breathing space */}
@@ -117,9 +117,9 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
         </div>
 
         <h2
-          className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-md leading-none transition-opacity duration-1000 ${
-            showGroom ? 'opacity-100' : 'opacity-0'
-          } ${hasVideo ? 'text-white' : 'text-[#41372F]'}`}
+          className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-md leading-none ${
+            hasVideo ? 'text-white' : 'text-[#41372F]'
+          }`}
         >
           {groomName}
         </h2>
