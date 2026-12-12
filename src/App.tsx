@@ -35,10 +35,7 @@ export const App: React.FC = () => {
         setGuestName(cleanName)
       }
 
-      // Dukungan hash #open jika tamu langsung membuka undangan yang sudah terbuka
-      if (window.location.hash === '#open') {
-        setIsOpen(true)
-      }
+
     } catch (err) {
       console.warn('Gagal membaca parameter URL:', err)
     }
