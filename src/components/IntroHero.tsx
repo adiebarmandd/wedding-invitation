@@ -89,7 +89,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
         initial={{ opacity: 0, scale: 0.96 }}
         animate={showGroom ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.96 }}
         transition={{ duration: 1 }}
-        className="relative z-10 my-auto py-4 max-w-xl px-4 flex flex-col items-center"
+        className="relative z-10 my-auto pt-24 pb-4 max-w-xl px-4 flex flex-col items-center"
       >
         {/* The Wedding Of (Moved down, snug right above bride's name) */}
         <p
