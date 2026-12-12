@@ -68,8 +68,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
               className="absolute inset-0 w-full h-full object-cover"
             />
           )}
-          {/* Dark Overlay for contrast */}
-          <div className="absolute inset-0 bg-black/20" />
+
         </div>
       ) : (
         /* Fallback background: Elegant subtle gradient & editorial botanical backdrop */
@@ -95,14 +94,14 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
         {/* The Wedding Of (Moved down, snug right above bride's name) */}
         <p
           className={`font-sans text-xs sm:text-sm tracking-[0.4em] uppercase font-medium mb-1.5 ${
-            hasVideo ? 'text-white/80' : 'text-[#73765D]'
+            hasVideo ? 'text-white/80' : 'text-[#41372F]/80'
           }`}
         >
           The Wedding Of
         </p>
 
         <h2
-          className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-md leading-none ${
+          className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] leading-none ${
             hasVideo ? 'text-white' : 'text-[#41372F]'
           }`}
         >
@@ -117,7 +116,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
         </div>
 
         <h2
-          className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-md leading-none ${
+          className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] leading-none ${
             hasVideo ? 'text-white' : 'text-[#41372F]'
           }`}
         >
@@ -128,7 +127,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
 
         <p
           className={`font-sans text-xs sm:text-sm tracking-[0.3em] font-semibold uppercase mt-1 ${
-            hasVideo ? 'text-white/90' : 'text-[#73765D]'
+            hasVideo ? 'text-white/90' : 'text-[#41372F]'
           }`}
         >
           {weddingDateLabel}
