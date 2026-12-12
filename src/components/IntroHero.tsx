@@ -88,9 +88,8 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
       {/* CENTER NAMES & DATE */}
       <motion.div
         initial={{ opacity: 0, scale: 0.96 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        viewport={{ once: true }}
-        transition={{ duration: 1, delay: 0.4 }}
+        animate={showGroom ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.96 }}
+        transition={{ duration: 1 }}
         className="relative z-10 my-auto py-4 max-w-xl px-4 flex flex-col items-center"
       >
         {/* The Wedding Of (Moved down, snug right above bride's name) */}
@@ -107,7 +106,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
             hasVideo ? 'text-white' : 'text-[#41372F]'
           }`}
         >
-          {brideName}
+          {groomName}
         </h2>
 
         {/* Ampersand with pleasant breathing space */}
