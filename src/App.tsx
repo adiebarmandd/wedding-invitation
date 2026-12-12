@@ -97,7 +97,11 @@ export const App: React.FC = () => {
           weddingDateLabel={weddingConfig.eventDateLabel}
           heroVideo={weddingConfig.heroVideo}
         />
-
+        
+        <IntroHero
+          isOpen={isOpen}
+          brideName={weddingConfig.brideName}
+          
         {/* 3. WE FOUND LOVE / QURANIC VERSE (SECTION 3) */}
         <QuranSection />
 
