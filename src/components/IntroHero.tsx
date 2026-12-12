@@ -94,7 +94,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
         {/* The Wedding Of (Moved down, snug right above bride's name) */}
         <p
           className={`font-sans text-xs sm:text-sm tracking-[0.4em] uppercase font-medium mb-1.5 ${
-            hasVideo ? 'text-white/80' : 'text-[#41372F]/80'
+            hasVideo ? 'text-[#41372F]/80' : 'text-[#41372F]/80'
           }`}
         >
           The Wedding Of
@@ -102,7 +102,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
 
         <h2
           className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] leading-none ${
-            hasVideo ? 'text-white' : 'text-[#41372F]'
+            hasVideo ? 'text-[#41372F]' : 'text-[#41372F]'
           }`}
         >
           {brideName}
@@ -117,7 +117,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
 
         <h2
           className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-[0_0_8px_rgba(255,255,255,0.8)] leading-none ${
-            hasVideo ? 'text-white' : 'text-[#41372F]'
+            hasVideo ? 'text-[#41372F]' : 'text-[#41372F]'
           }`}
         >
           {groomName}
@@ -127,7 +127,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
 
         <p
           className={`font-sans text-xs sm:text-sm tracking-[0.3em] font-semibold uppercase mt-1 ${
-            hasVideo ? 'text-white/90' : 'text-[#41372F]'
+            hasVideo ? 'text-[#41372F]' : 'text-[#41372F]'
           }`}
         >
           {weddingDateLabel}
