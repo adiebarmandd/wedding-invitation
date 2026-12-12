@@ -36,7 +36,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
             src={heroVideo}
           />
           {/* Dark Overlay for contrast */}
-          <div className="absolute inset-0 bg-black/45 backdrop-blur-[1px]" />
+          <div className="absolute inset-0 bg-black/20" />
         </div>
       ) : (
         /* Fallback background: Elegant subtle gradient & editorial botanical backdrop */
