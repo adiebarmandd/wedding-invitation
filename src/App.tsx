@@ -92,15 +92,12 @@ export const App: React.FC = () => {
       <main className="w-full">
         {/* 2. INTRO / CINEMATIC HERO (SECTION 2) */}
         <IntroHero
+          isOpen={isOpen}
           brideName={weddingConfig.brideName}
           groomName={weddingConfig.groomName}
           weddingDateLabel={weddingConfig.eventDateLabel}
           heroVideo={weddingConfig.heroVideo}
         />
-        
-        <IntroHero
-          isOpen={isOpen}
-          brideName={weddingConfig.brideName}
           
         {/* 3. WE FOUND LOVE / QURANIC VERSE (SECTION 3) */}
         <QuranSection />
