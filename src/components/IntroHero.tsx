@@ -1,9 +1,12 @@
-import React from 'react'
+import React, { useState, useRef, useEffect } from 'react'
+const GROOM_APPEAR_AT = 7 // detik ke berapa nama mempelai pria muncul
+const POSTER_URL = '/images/poster.jpg'
 import { motion } from 'framer-motion'
 import { FloralDivider } from './FloralOrnament'
 import { ScrollIndicator } from './ScrollIndicator'
 
 interface IntroHeroProps {
+  isOpen: boolean
   brideName: string
   groomName: string
   weddingDateLabel: string
@@ -11,12 +14,29 @@ interface IntroHeroProps {
 }
 
 export const IntroHero: React.FC<IntroHeroProps> = ({
+  isOpen,
   brideName,
   groomName,
   weddingDateLabel,
   heroVideo = '',
 }) => {
   const hasVideo = Boolean(heroVideo && heroVideo.trim().length > 0)
+    const videoRef = useRef<HTMLVideoElement | null>(null)
+  const [showGroom, setShowGroom] = useState(!hasVideo)
+  const [videoEnded, setVideoEnded] = useState(false)
+
+  const showFallback = () => {
+    setShowGroom(true)
+    setVideoEnded(true)
+  }
+
+  // Putar video dari awal saat undangan dibuka
+  useEffect(() => {
+    if (isOpen && videoRef.current) {
+      videoRef.current.currentTime = 0
+      videoRef.current.play().catch(showFallback)
+    }
+  }, [isOpen])
 
   return (
     <section
@@ -28,12 +48,26 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
         /* Video background if provided in config */
         <div className="absolute inset-0 w-full h-full z-0 overflow-hidden">
           <video
-            autoPlay
+            ref={videoRef}
             muted
-            loop
             playsInline
+            preload="auto"
+            poster={POSTER_URL}
             className="w-full h-full object-cover"
             src={heroVideo}
+            onTimeUpdate={(e) => {
+              if (e.currentTarget.currentTime >= GROOM_APPEAR_AT) setShowGroom(true)
+            }}
+            onEnded={showFallback}
+            onError={showFallback}
+          />
+          {videoEnded && (
+            <img
+              src={POSTER_URL}
+              alt=""
+              className="absolute inset-0 w-full h-full object-cover"
+            />
+          )}
           />
           {/* Dark Overlay for contrast */}
           <div className="absolute inset-0 bg-black/20" />
@@ -85,9 +119,9 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
         </div>
 
         <h2
-          className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-md leading-none ${
-            hasVideo ? 'text-white' : 'text-[#41372F]'
-          }`}
+          className={`font-montecarlo text-6xl sm:text-8xl md:text-9xl font-normal drop-shadow-md leading-none transition-opacity duration-1000 ${
+            showGroom ? 'opacity-100' : 'opacity-0'
+          } ${hasVideo ? 'text-white' : 'text-[#41372F]'}`}
         >
           {groomName}
         </h2>
