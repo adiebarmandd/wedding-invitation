@@ -11,12 +11,12 @@ export const FloralCorner: React.FC<FloralCornerProps> = ({
 }) => {
   const getTransform = () => {
     switch (position) {
-      case 'top-right':
+      case 'top-left':
         return 'scale-x-[-1]'
       case 'bottom-left':
-        return 'scale-y-[-1]'
-      case 'bottom-right':
         return 'scale-[-1]'
+      case 'bottom-right':
+        return 'scale-y-[-1]'
       default:
         return ''
     }
