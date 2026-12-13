@@ -24,54 +24,12 @@ export const FloralCorner: React.FC<FloralCornerProps> = ({
 
   return (
     <div className={`pointer-events-none select-none ${getTransform()} ${className}`}>
-      <svg
-        viewBox="0 0 120 120"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        className="w-20 h-20 md:w-28 md:h-28 opacity-70"
-      >
-        {/* Soft Olive Leaves */}
-        <path
-          d="M12 12C28 24 38 48 40 70C30 58 20 42 12 12Z"
-          fill="#73765D"
-          fillOpacity="0.45"
-        />
-        <path
-          d="M12 12C24 28 48 38 70 40C58 30 42 20 12 12Z"
-          fill="#73765D"
-          fillOpacity="0.35"
-        />
-        {/* Delicate Gold Stems and Tendrils */}
-        <path
-          d="M12 12C35 35 60 45 95 48"
-          stroke="#B69A70"
-          strokeWidth="1.2"
-          strokeLinecap="round"
-        />
-        <path
-          d="M12 12C35 35 45 60 48 95"
-          stroke="#B69A70"
-          strokeWidth="1.2"
-          strokeLinecap="round"
-        />
-        <path
-          d="M45 45C55 52 68 56 80 54M45 45C52 55 56 68 54 80"
-          stroke="#B69A70"
-          strokeWidth="0.9"
-          strokeDasharray="2 2"
-        />
-        {/* Soft Floral Buds */}
-        <circle cx="95" cy="48" r="3.5" fill="#B69A70" fillOpacity="0.8" />
-        <circle cx="48" cy="95" r="3.5" fill="#B69A70" fillOpacity="0.8" />
-        <circle cx="80" cy="54" r="2.5" fill="#D4C09E" />
-        <circle cx="54" cy="80" r="2.5" fill="#D4C09E" />
-        {/* Central petal accent */}
-        <path
-          d="M26 26C38 32 44 42 46 52C40 44 32 38 26 26Z"
-          fill="#B69A70"
-          fillOpacity="0.4"
-        />
-      </svg>
+      <img
+        src="/images/flowercornerborder.webp"
+        alt=""
+        draggable={false}
+        className="w-24 h-24 md:w-32 md:h-32 object-contain"
+      />
     </div>
   )
 }
