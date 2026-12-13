@@ -11,6 +11,7 @@ interface IntroHeroProps {
   groomName: string
   weddingDateLabel: string
   heroVideo?: string
+  onVideoEnd?: () => void
 }
 
 export const IntroHero: React.FC<IntroHeroProps> = ({
@@ -19,6 +20,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
   groomName,
   weddingDateLabel,
   heroVideo = '',
+  onVideoEnd,
 }) => {
   const hasVideo = Boolean(heroVideo && heroVideo.trim().length > 0)
     const videoRef = useRef<HTMLVideoElement | null>(null)
@@ -28,6 +30,7 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
   const showFallback = () => {
     setShowGroom(true)
     setVideoEnded(true)
+    onVideoEnd?.()
   }
 
   // Putar video dari awal saat undangan dibuka
