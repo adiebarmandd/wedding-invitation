@@ -65,7 +65,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
                 alt=""
                 loading="lazy"
                 draggable={false}
-                className="absolute -top-4 -left-12 w-28 sm:w-32 h-auto z-0 pointer-events-none select-none"
+                className="absolute -top-10 -left-20 w-44 sm:w-48 h-auto z-0 pointer-events-none select-none"
               />
               <ArchFrame className="relative z-10 w-56 sm:w-64 aspect-[3/4] flex items-center justify-center overflow-hidden bg-gradient-to-b from-[#F8F4ED] to-[#EFE6D9]">              {bridePhoto && bridePhoto.trim() !== '' ? (
                 <img
@@ -130,7 +130,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
                 alt=""
                 loading="lazy"
                 draggable={false}
-                className="absolute -top-4 -left-12 w-28 sm:w-32 h-auto z-0 pointer-events-none select-none"
+                className="absolute -top-10 -right-20 scale-x-[-1] w-44 sm:w-48 h-auto z-0 pointer-events-none select-none"
               />
             <ArchFrame className="relative z-10 w-56 sm:w-64 aspect-[3/4] flex items-center justify-center overflow-hidden bg-gradient-to-b from-[#F8F4ED] to-[#EFE6D9]">
   {groomPhoto && groomPhoto.trim() !== '' ? (
