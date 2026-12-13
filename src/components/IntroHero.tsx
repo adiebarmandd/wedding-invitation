@@ -138,7 +138,11 @@ export const IntroHero: React.FC<IntroHeroProps> = ({
       </motion.div>
 
       {/* BOTTOM SCROLL INDICATOR */}
-      <div className="relative z-10 pb-4">
+      <div
+        className={`relative z-10 pb-4 transition-opacity duration-1000 delay-700 ${
+          showGroom ? 'opacity-100' : 'opacity-0 pointer-events-none'
+        }`}
+      >
         <ScrollIndicator targetId="we-found-love" />
       </div>
     </section>
