@@ -33,7 +33,7 @@ export default {
         serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
         display: ['"Playfair Display"', 'Georgia', 'serif'],
         sans: ['Montserrat', 'system-ui', 'sans-serif'],
-        arabic: ['Amiri', 'serif'],
+        arabic: ['"Aref Ruqaa"', 'serif'],
         vibes: ['"Great Vibes"', 'cursive'],
         montecarlo: ['"MonteCarlo"', 'cursive'],
       },
