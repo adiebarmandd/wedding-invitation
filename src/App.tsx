@@ -17,6 +17,9 @@ export const App: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false)
   const [guestName, setGuestName] = useState(weddingConfig.defaultGuestName)
   const [startMusic, setStartMusic] = useState(false)
+  const [heroVideoDone, setHeroVideoDone] = useState(false)
+  const hasHeroVideo = Boolean(weddingConfig.heroVideo && weddingConfig.heroVideo.trim().length > 0)
+  const showButterflies = isOpen && (heroVideoDone || !hasHeroVideo)
 
   // Sinkronkan judul tab browser dengan nama mempelai dari konfigurasi
   useEffect(() => {
@@ -69,7 +72,7 @@ export const App: React.FC = () => {
       />
 
       {/* BACKGROUND BUTTERFLIES (SECTION 2 / OPTIONAL) */}
-      <ButterflyAnimation enabled={weddingConfig.optionalButterflies} />
+      <ButterflyAnimation enabled={weddingConfig.optionalButterflies && showButterflies} />
 
       {/* FLOATING MUSIC PLAYER (OPTIONAL) */}
       <MusicControl
@@ -94,6 +97,7 @@ export const App: React.FC = () => {
           groomName={weddingConfig.groomName}
           weddingDateLabel={weddingConfig.eventDateLabel}
           heroVideo={weddingConfig.heroVideo}
+          onVideoEnd={() => setHeroVideoDone(true)}
         />
           
         {/* 3. WE FOUND LOVE / QURANIC VERSE (SECTION 3) */}
