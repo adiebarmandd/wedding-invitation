@@ -59,7 +59,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
             className="flex-1 max-w-sm flex flex-col items-center"
           >
             {/* Foto / Placeholder Arch */}
-            <div className="relative mb-6">
+             <div className="relative mb-6">
               <img
                 src="/images/flowerbouquet.webp"
                 alt=""
@@ -67,8 +67,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
                 draggable={false}
                 className="absolute -top-4 -left-12 w-28 sm:w-32 h-auto z-0 pointer-events-none select-none"
               />
-              <ArchFrame className="relative z-10 w-56 sm:w-64 aspect-[3/4] flex items-center justify-center overflow-hidden bg-gradient-to-b from-[#F8F4ED] to-[#EFE6D9]">
-              {bridePhoto && bridePhoto.trim() !== '' ? (
+              <ArchFrame className="relative z-10 w-56 sm:w-64 aspect-[3/4] flex items-center justify-center overflow-hidden bg-gradient-to-b from-[#F8F4ED] to-[#EFE6D9]">              {bridePhoto && bridePhoto.trim() !== '' ? (
                 <img
                   src={bridePhoto}
                   alt={brideFullName}
