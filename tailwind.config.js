@@ -39,7 +39,7 @@ export default {
       },
       boxShadow: {
         'soft-gold': '0 10px 30px -10px rgba(182, 154, 112, 0.25)',
-        'soft-card': '0 4px 20px 0 rgba(65, 55, 47, 0.06)',
+        'soft-card': '0 10px 30px -6px rgba(65, 55, 47, 0.22), 0 3px 8px rgba(65, 55, 47, 0.10)',
       },
       animation: {
         'fade-in': 'fadeIn 1s ease-out forwards',
