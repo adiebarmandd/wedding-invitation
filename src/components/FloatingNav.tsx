@@ -62,11 +62,11 @@ export const FloatingNav: React.FC<FloatingNavProps> = ({ isOpen, hasGift, hasRs
     <AnimatePresence>
       {isVisible && (
         <motion.nav
-          initial={{ y: 50, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          exit={{ y: 50, opacity: 0 }}
+          initial={{ x: '-50%', y: 50, opacity: 0 }}
+          animate={{ x: '-50%', y: 0, opacity: 1 }}
+          exit={{ x: '-50%', y: 50, opacity: 0 }}
           transition={{ duration: 0.3 }}
-          className="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 px-3 py-2 rounded-full bg-white/90 backdrop-blur-md border border-[#B69A70]/30 shadow-soft-gold flex items-center gap-1 sm:gap-2"
+          className="fixed bottom-5 left-1/2 z-40 px-3 py-2 rounded-full bg-white/90 backdrop-blur-md border border-[#B69A70]/30 shadow-soft-gold flex items-center gap-1 sm:gap-2"
           aria-label="Navigasi Undangan"
         >
           {navItems.map((item) => {
