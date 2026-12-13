@@ -17,7 +17,14 @@ interface EventSectionProps {
   brideName: string
   groomName: string
 }
-
+const TwoRingsIcon: React.FC<{ className?: string }> = ({ className = '' }) => (
+  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" strokeWidth="2" className={className} aria-hidden="true">
+    <circle cx="11.5" cy="20" r="8" />
+    <circle cx="20.5" cy="20" r="8" />
+    <path d="M5 8.5 7 6h4l2 2.5-4 4z" fill="currentColor" stroke="none" />
+    <path d="M19 8.5 21 6h4l2 2.5-4 4z" fill="currentColor" stroke="none" />
+  </svg>
+)
 export const EventSection: React.FC<EventSectionProps> = ({
   weddingDate,
   eventDay,
@@ -116,7 +123,7 @@ export const EventSection: React.FC<EventSectionProps> = ({
             className="p-8 rounded-3xl bg-white/70 border border-[#B69A70]/30 shadow-soft-card flex flex-col items-center relative overflow-hidden"
           >
             <div className="w-12 h-12 rounded-full bg-[#EFE6D9] flex items-center justify-center mb-4 text-[#73765D]">
-              <Clock className="w-5 h-5 text-[#B69A70]" />
+              <TwoRingsIcon className="w-7 h-7 text-[#B69A70]" />
             </div>
 
             <h3 className="font-serif text-2xl font-semibold text-[#41372F] mb-2 uppercase tracking-wide">
