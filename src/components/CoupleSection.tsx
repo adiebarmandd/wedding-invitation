@@ -59,7 +59,15 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
             className="flex-1 max-w-sm flex flex-col items-center"
           >
             {/* Foto / Placeholder Arch */}
-            <ArchFrame className="w-56 sm:w-64 aspect-[3/4] flex items-center justify-center overflow-hidden mb-6 bg-gradient-to-b from-[#F8F4ED] to-[#EFE6D9]">
+            <div className="relative mb-6">
+              <img
+                src="/images/flowerbouquet.webp"
+                alt=""
+                loading="lazy"
+                draggable={false}
+                className="absolute -top-4 -left-12 w-28 sm:w-32 h-auto z-0 pointer-events-none select-none"
+              />
+              <ArchFrame className="relative z-10 w-56 sm:w-64 aspect-[3/4] flex items-center justify-center overflow-hidden bg-gradient-to-b from-[#F8F4ED] to-[#EFE6D9]">
               {bridePhoto && bridePhoto.trim() !== '' ? (
                 <img
                   src={bridePhoto}
@@ -82,6 +90,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
                 </div>
               )}
             </ArchFrame>
+            </div>
 
             {/* Nama & Orang Tua */}
             <h3 className="font-montecarlo text-4xl sm:text-5xl font-normal text-[#41372F] tracking-wide mb-1">
@@ -116,14 +125,14 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
             className="flex-1 max-w-sm flex flex-col items-center"
           >
             {/* Foto / Placeholder Arch */}
-            <ArchFrame className="w-56 sm:w-64 aspect-[3/4] flex items-center justify-center overflow-hidden mb-6 bg-gradient-to-b from-[#F8F4ED] to-[#EFE6D9]">
-              {groomPhoto && groomPhoto.trim() !== '' ? (
-                <img
-                  src={groomPhoto}
-                  alt={groomFullName}
-                  loading="lazy"
-                  className="w-full h-full object-cover object-top rounded-t-[110px] rounded-b-xl"
-                />
+            <div className="relative mb-6">
+              <img
+                src="/images/flowerbouquet.webp"
+                alt=""
+                loading="lazy"
+                draggable={false}
+                className="absolute -top-4 -right-12 scale-x-[-1] w-28 sm:w-32 h-auto z-0 pointer-events-none select-none"
+              />
               ) : (
                 /* Elegant Editorial Placeholder */
                 <div className="flex flex-col items-center justify-center p-6 text-center text-[#B69A70]">
@@ -139,6 +148,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
                 </div>
               )}
             </ArchFrame>
+            </div>
 
             {/* Nama & Orang Tua */}
             <h3 className="font-montecarlo text-4xl sm:text-5xl font-normal text-[#41372F] tracking-wide mb-1">
