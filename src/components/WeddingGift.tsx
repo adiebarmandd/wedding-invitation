@@ -53,10 +53,10 @@ export const WeddingGift: React.FC<WeddingGiftProps> = ({ enabled, bankAccounts 
       <div className="max-w-4xl mx-auto flex flex-col items-center text-center">
         {/* HEADER */}
         <motion.div
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 1.1 }}
           className="max-w-xl mx-auto mb-10"
         >
           <div className="w-12 h-12 rounded-full bg-[#EFE6D9] flex items-center justify-center mx-auto mb-4 text-[#73765D]">
@@ -84,9 +84,9 @@ export const WeddingGift: React.FC<WeddingGiftProps> = ({ enabled, bankAccounts 
             return (
               <motion.div
                 key={account.bankName + idx}
-                initial={{ opacity: 0, y: 25 }}
+                initial={{ opacity: 0, y: 60 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.7, delay: idx * 0.15 }}
                 className="relative p-7 rounded-3xl bg-white/80 border border-[#B69A70]/35 shadow-soft-card flex flex-col items-center text-center overflow-hidden"
               >
