@@ -48,10 +48,10 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ enabled, photos 
       <div className="max-w-5xl mx-auto flex flex-col items-center text-center">
         {/* HEADER */}
         <motion.div
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 1.1 }}
           className="max-w-xl mx-auto mb-10"
         >
           <p className="font-sans text-xs tracking-[0.35em] uppercase text-[#73765D] font-medium mb-1">
@@ -71,7 +71,7 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ enabled, photos 
                 key={photo.id}
                 initial={{ opacity: 0, scale: 0.95 }}
                 whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.5, delay: idx * 0.08 }}
                 onClick={() => setSelectedIndex(idx)}
                 className="group relative aspect-[3/4] rounded-2xl overflow-hidden cursor-pointer shadow-soft-card border border-[#B69A70]/30"
