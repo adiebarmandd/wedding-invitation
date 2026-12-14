@@ -63,7 +63,7 @@ export const EventSection: React.FC<EventSectionProps> = ({
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8 }}
           className="max-w-xl mx-auto"
         >
@@ -93,9 +93,9 @@ export const EventSection: React.FC<EventSectionProps> = ({
 
         {/* EVENT INVITATION TEXT */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8 }}
           className="max-w-xl mx-auto mb-10"
         >
@@ -116,9 +116,9 @@ export const EventSection: React.FC<EventSectionProps> = ({
         <div className="w-full max-w-3xl grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mb-10">
           {/* AKAD NIKAH CARD */}
           <motion.div
-            initial={{ opacity: 0, y: 25 }}
+            initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.7, delay: 0.1 }}
             className="p-8 rounded-3xl bg-white/70 border border-[#B69A70]/30 shadow-soft-card flex flex-col items-center relative overflow-hidden"
           >
@@ -139,9 +139,9 @@ export const EventSection: React.FC<EventSectionProps> = ({
 
           {/* RESEPSI CARD */}
           <motion.div
-            initial={{ opacity: 0, y: 25 }}
+            initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.7, delay: 0.2 }}
             className="p-8 rounded-3xl bg-white/70 border border-[#B69A70]/30 shadow-soft-card flex flex-col items-center relative overflow-hidden"
           >
@@ -163,9 +163,9 @@ export const EventSection: React.FC<EventSectionProps> = ({
 
         {/* LOCATION CARD */}
         <motion.div
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8, delay: 0.3 }}
           className="w-full max-w-3xl p-8 rounded-3xl bg-white/80 border border-[#B69A70]/35 shadow-soft-card flex flex-col items-center"
         >
@@ -211,7 +211,7 @@ export const EventSection: React.FC<EventSectionProps> = ({
 
             {showMapsNotice && (
               <motion.div
-                initial={{ opacity: 0, y: 5 }}
+                initial={{ opacity: 0, y: 60 }}
                 animate={{ opacity: 1, y: 0 }}
                 className="flex items-center gap-1.5 text-xs text-[#887869] mt-2 italic"
               >
