@@ -62,10 +62,10 @@ export const RSVPSection: React.FC<RSVPSectionProps> = ({
       <div className="max-w-4xl mx-auto flex flex-col items-center text-center">
         {/* HEADER */}
         <motion.div
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 1.1 }}
           className="max-w-xl mx-auto mb-10"
         >
           <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center mx-auto mb-4 text-[#73765D] shadow-sm">
