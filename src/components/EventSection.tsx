@@ -64,7 +64,7 @@ export const EventSection: React.FC<EventSectionProps> = ({
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 1.1 }}
           className="max-w-xl mx-auto"
         >
           <p className="font-sans text-xs tracking-[0.35em] uppercase text-[#73765D] font-medium mb-1">
@@ -96,7 +96,7 @@ export const EventSection: React.FC<EventSectionProps> = ({
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 1.1 }}
           className="max-w-xl mx-auto mb-10"
         >
           <p className="font-sans text-xs sm:text-sm text-[#63564A] leading-relaxed">
@@ -166,7 +166,7 @@ export const EventSection: React.FC<EventSectionProps> = ({
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
+          transition={{ duration: 1.1, delay: 0.3 }}
           className="w-full max-w-3xl p-8 rounded-3xl bg-white/80 border border-[#B69A70]/35 shadow-soft-card flex flex-col items-center"
         >
           <div className="w-12 h-12 rounded-full bg-[#EFE6D9] flex items-center justify-center mb-4 text-[#73765D]">
