@@ -13,7 +13,7 @@ export const QuranSection: React.FC = () => {
       <div className="absolute w-72 h-72 rounded-full bg-[#B69A70]/10 blur-2xl pointer-events-none -bottom-10 -left-10" />
 
       <motion.div
-        initial={{ opacity: 0, y: 30 }}
+        initial={{ opacity: 0, y: 60 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: '0.3' }}
         transition={{ duration: 0.9, ease: 'easeOut' }}
