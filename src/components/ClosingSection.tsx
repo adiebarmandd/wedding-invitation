@@ -23,10 +23,10 @@ export const ClosingSection: React.FC<ClosingSectionProps> = ({
       <FloralCorner position="bottom-right" className="absolute bottom-2 right-2" />
 
       <motion.div
-        initial={{ opacity: 0, y: 30 }}
+        initial={{ opacity: 0, y: 60 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.9 }}
+        viewport={{ once: true, amount: 0.3 }}
+        transition={{ duration: 1.1 }}
         className="max-w-xl mx-auto flex flex-col items-center relative z-10"
       >
         <p className="font-sans text-xs tracking-[0.35em] uppercase text-[#73765D] font-medium mb-1">
