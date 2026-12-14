@@ -15,7 +15,7 @@ export const QuranSection: React.FC = () => {
       <motion.div
         initial={{ opacity: 0, y: 60 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, margin: '0.3' }}
+        viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 1.1, ease: 'easeOut' }}
         className="relative z-10 max-w-2xl mx-auto flex flex-col items-center"
       >
