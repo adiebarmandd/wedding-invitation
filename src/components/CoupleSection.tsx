@@ -33,7 +33,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8 }}
           className="max-w-xl mx-auto mb-14"
         >
@@ -54,7 +54,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.9, delay: 0.1 }}
             className="flex-1 max-w-sm flex flex-col items-center"
           >
@@ -104,7 +104,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             className="flex flex-col items-center my-2 md:my-0"
           >
@@ -119,7 +119,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.9, delay: 0.3 }}
             className="flex-1 max-w-sm flex flex-col items-center"
           >
