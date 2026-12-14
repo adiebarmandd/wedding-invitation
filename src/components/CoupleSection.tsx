@@ -34,7 +34,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 1.1 }}
           className="max-w-xl mx-auto mb-14"
         >
           <p className="font-arabic text-2xl sm:text-3xl text-[#41372F] mb-4" dir="rtl">
@@ -55,7 +55,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
             initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.9, delay: 0.1 }}
+            transition={{ duration: 1.1, delay: 0.1 }}
             className="flex-1 max-w-sm flex flex-col items-center"
           >
             {/* Foto / Placeholder Arch */}
@@ -105,7 +105,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            transition={{ duration: 1.1, delay: 0.2 }}
             className="flex flex-col items-center my-2 md:my-0"
           >
             <div className="hidden md:block w-[1px] h-12 bg-gradient-to-b from-transparent to-[#B69A70]/60 mb-2" />
