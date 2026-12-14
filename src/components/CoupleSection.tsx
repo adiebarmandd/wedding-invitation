@@ -31,7 +31,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
       <div className="max-w-4xl mx-auto flex flex-col items-center text-center">
         {/* BASMALAH & SALAM */}
         <motion.div
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8 }}
@@ -52,7 +52,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
         <div className="w-full flex flex-col md:flex-row items-center justify-center gap-10 md:gap-14">
           {/* MEMPELAI WANITA */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.9, delay: 0.1 }}
@@ -117,7 +117,7 @@ export const CoupleSection: React.FC<CoupleSectionProps> = ({
 
           {/* MEMPELAI PRIA */}
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.9, delay: 0.3 }}
